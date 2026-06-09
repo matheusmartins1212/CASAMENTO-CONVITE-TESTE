@@ -1,0 +1,19 @@
+# Dependencies and Next.js output
+node_modules/
+.next/
+out/
+
+# Local logs and caches
+*.log
+tsconfig.tsbuildinfo
+
+# Local review artifacts
+Prints demonstrativos/
+
+# Original source video exceeds GitHub's file-size limit.
+public/Nosso sim.mov
+
+# Environment files
+.env
+.env.*
+!.env.example
